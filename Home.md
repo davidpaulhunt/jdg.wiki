@@ -1,4 +1,4 @@
-# jdg (judge)
+# jdg (pronounced _judge_)
 >Right or Wrong. Yes or No. True or False. Simplified.
 
 Here you will find:
